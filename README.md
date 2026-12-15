@@ -2,7 +2,7 @@
 
 Для сети магазинов разработал **PhotoBase**, приложение для привязки фото к артикулам. Мой **сервис анализа звонков** для CRM обрабатывал более 5 часов аудио в день.
 
-**[Смысл](https://github.com/raydenoir/ochen-test)** · Редактор SVG-иллюстраций с локальным ИИ. [Пример ↗](https://github.com/raydenoir/ochen-test/blob/main/examples/team-square.svg)
+**[Смысл](https://github.com/raydenoir/smysl)** · Редактор SVG-иллюстраций с локальным ИИ. [Пример ↗](https://github.com/raydenoir/smysl/blob/main/examples/education-album.svg)
 
 **[Stockroom](https://github.com/raydenoir/stockroom)** · Заказы и резервирование товаров на FastAPI и PostgreSQL.
 
