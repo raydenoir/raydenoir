@@ -1,8 +1,8 @@
 <p>
   <a href="https://raydenoir.github.io/" title="Открыть портфолио · raydenoir.github.io">
     <picture>
-      <source media="(max-width: 700px)" srcset="assets/flight-small.webp">
-      <img src="assets/flight-wide.webp" alt="raydenoir · Открыть портфолио" width="100%">
+      <source media="(max-width: 700px)" srcset="assets/portfolio-small.webp">
+      <img src="assets/portfolio-wide.webp" alt="raydenoir · Открыть портфолио" width="100%">
     </picture>
   </a>
 </p>
